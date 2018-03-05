@@ -1,4 +1,4 @@
-* The Lens of Essential Experience (2)
+* The Lens of Essential Experience (2) (_Discussing_)
 
 * The Lens of Inner Contradiction (92) (_Pending questions_)
 
