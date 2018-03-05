@@ -12,7 +12,7 @@
 
    2.2. Owner
 
-3. Zones
+3. [Zones](https://github.com/kenan-rhoton/card-game/wiki/Zones)
 
    3.0. General
 
