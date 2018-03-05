@@ -4,7 +4,7 @@
 
    1.0. General
 
-2. Parts of a Card
+2. [Parts of a Card](https://github.com/kenan-rhoton/card-game/wiki/Parts-of-a-Card)
 
    2.0. General
 
