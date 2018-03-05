@@ -1,7 +1,7 @@
 * [The Lens of Essential Experience (2)](https://github.com/kenan-rhoton/card-game/wiki/Lens-002:-The-Lens-of-Essential-Experience) (_Discussing_)
 
-* The Lens of Inner Contradiction (92) (_Pending questions_)
+* [The Lens of Inner Contradiction (92)](https://github.com/kenan-rhoton/card-game/wiki/Lens-092:-The-Lens-of-Inner-Contradiction) (_Pending questions_)
 
-* The Lens of Documentation (102) (_Pending questions_)
+* [The Lens of Documentation (102)](https://github.com/kenan-rhoton/card-game/wiki/Lens-102:-The-Lens-of-Documentation) (_Pending questions_)
 
-* The Lens of Your Secret Purpose (∞)
+* [The Lens of Your Secret Purpose (∞)]https://github.com/kenan-rhoton/card-game/wiki/Lens-%E2%88%9E:-The-Lens-of-Your-Secret-Purpose)
