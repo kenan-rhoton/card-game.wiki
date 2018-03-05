@@ -27,3 +27,11 @@
    4.0. General
 
    4.1. Playing a Card
+
+5. Game Structure
+
+   5.0. General
+   
+   5.1. Beginning the game
+
+   5.2. Ending the game
