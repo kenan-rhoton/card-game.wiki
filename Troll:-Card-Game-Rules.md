@@ -2,7 +2,7 @@
 
 1. Game Concepts
 
-   100. General
+   1.1. General
 
 2. Parts of a Card
 
