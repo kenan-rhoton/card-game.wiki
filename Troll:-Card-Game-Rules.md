@@ -6,17 +6,17 @@
 
 2. Parts of a Card
 
-   200. General
+   2.1. General
 
-   201. Power
+   2.2. Power
 
 3. Zones
 
-   300. General
+   3.0. General
 
-   301. Hand
+   3.1. Hand
 
-   302. Board
+   3.2. Board
 
    303. Row
 
