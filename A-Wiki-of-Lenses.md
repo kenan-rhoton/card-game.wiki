@@ -4,4 +4,4 @@
 
 * [The Lens of Documentation (102)](https://github.com/kenan-rhoton/card-game/wiki/Lens-102:-The-Lens-of-Documentation) (_Pending questions_)
 
-* [The Lens of Your Secret Purpose (∞)]https://github.com/kenan-rhoton/card-game/wiki/Lens-%E2%88%9E:-The-Lens-of-Your-Secret-Purpose)
+* [The Lens of Your Secret Purpose (∞)](https://github.com/kenan-rhoton/card-game/wiki/Lens-%E2%88%9E:-The-Lens-of-Your-Secret-Purpose)
