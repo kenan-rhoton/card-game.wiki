@@ -1,6 +1,6 @@
 2.0. General
 
-     2.0.1. The parts of a card are power *(and nothing else, right now)*.
+     2.0.1. The parts of a card are power and owner.
 
 2.1. Power
 
