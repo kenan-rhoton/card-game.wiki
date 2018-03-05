@@ -22,7 +22,7 @@
 
    3.3. Row
 
-4. Turn Structure
+4. [Turn Structure](https://github.com/kenan-rhoton/card-game/wiki/Turn-Structure)
 
    4.0. General
 
