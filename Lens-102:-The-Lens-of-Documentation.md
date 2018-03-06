@@ -6,3 +6,5 @@ To ensure you are writing the documents you need, and skipping the ones you don'
 
 *- What needs to be communicated while making this game?*
 
+* Perquè es prenen les decisions i quines espectatives es tenen de cada canvi.
+
