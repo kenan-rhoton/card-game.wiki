@@ -2,7 +2,7 @@ A good game cannot contain properties that defeat the game's very purpose. To re
 
 *- What is the purpose of my game?*
 
-Aconseguir la victoria mitjançant **molta** estrategia, **força** adaptació a les noves situacions i **poc** efecte de la sort. Tot, mantenint partides de menys de 20 minuts.
+* Aconseguir la victoria mitjançant **molta** estrategia, **força** adaptació a les noves situacions i **poc** efecte de la sort. Tot, mantenint partides de menys de 20 minuts.
 
 *- What are the purposes of each subsystem in my game?*
 
