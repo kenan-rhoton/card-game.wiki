@@ -1,4 +1,4 @@
-* [The Lens of Essential Experience (2)](https://github.com/kenan-rhoton/card-game/wiki/Lens-002:-The-Lens-of-Essential-Experience) (_Discussing_)
+* [The Lens of Essential Experience (2)](https://github.com/kenan-rhoton/card-game/wiki/Lens-002:-The-Lens-of-Essential-Experience)
 
 * [The Lens of Inner Contradiction (92)](https://github.com/kenan-rhoton/card-game/wiki/Lens-092:-The-Lens-of-Inner-Contradiction) (_Pending questions_)
 
