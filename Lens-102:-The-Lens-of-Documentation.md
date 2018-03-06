@@ -2,7 +2,7 @@ To ensure you are writing the documents you need, and skipping the ones you don'
 
 *- What do we need to remember while making this game?*
 
-Cal tenir un **Manual**, com el que recull aquesta Wiki, perque les regles siguin sempre clares i s'implementin d'acord al que voldriem.
+* Cal tenir un **Manual**, com el que recull aquesta Wiki, perque les regles siguin sempre clares i s'implementin d'acord al que voldriem.
 
 *- What needs to be communicated while making this game?*
 
