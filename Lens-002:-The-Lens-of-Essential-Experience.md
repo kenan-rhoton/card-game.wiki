@@ -7,15 +7,15 @@ Ser un **general** que prepara una **batalla** i **escull la via** per guanyar-l
 
 *- What is essential to the experience?*
 
-1 - Que el disseny de les cartes respongui al que seria raonable esperar de la unitat/personatge que representen.
+1. Que el disseny de les cartes respongui al que seria raonable esperar de la unitat/personatge que representen.
 
-2- Que les cartes generin la sensació d'excèrcit.
+2. Que les cartes generin la sensació d'excèrcit.
 
-3 - Algún element diferent en cada partida, més enllà del (possible) deckbuilding.
+3. Algún element diferent en cada partida, més enllà del (possible) deckbuilding.
 
-4 - Per aconseguir que es pugui escullir la via per guanyar: Que no hi hagi en cada moment una jugada estrictament millor.
+4. Per aconseguir que es pugui escullir la via per guanyar: Que no hi hagi en cada moment una jugada estrictament millor.
 
-5 - Per aconseguir que la habilitat estratègica sigui el principal determinant: Que hi hagi jugades millors que altres en tot moment.
+5. Per aconseguir que la habilitat estratègica sigui el principal determinant: Que hi hagi jugades millors que altres en tot moment.
 
 
 *- How can my game capture that essence?*
