@@ -1,5 +1,3 @@
-*The Lens of Infinite Inspiration (13)**
-
 *When you know how to listen, everybody is the guru. - Ram Dass*
 
 To use this lens, stop looking at your game, or games like it. Instead, look everywhere else. Ask yourself these questions:
