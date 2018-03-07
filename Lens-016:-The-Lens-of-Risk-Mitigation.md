@@ -23,3 +23,6 @@ To use this lens, stop thinking positively, and start to seriously consider the 
 * (2, 3, 4, 9 i 11) La idea de fer les Lenses és precisament evitar que qualsevol d'aquests punts sigui un problema.
 Si treballem **junts** i **a fons** les 113 Lenses, cap d'aquests punts hauria de ser un problema.
 Ull! Caldrà anar documentant el que decidim, si no si que hi ha risc de que anem donant voltes al mateix *ad nauseam*.
+* (1, 5 i 10) En Kenan, com a DevMaster, farà tot el possible perquè no passin.
+* (5) Les discusions tindràn un **timeout** i qui no hagi dit res acceptarà la decisió presa.
+* (4) Tenint una ment oberta, **paciència**, **dir les coses bé** i **disculpar-nos** com a gent adulta quan fiquem la pota.
