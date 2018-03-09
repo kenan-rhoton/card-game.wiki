@@ -11,3 +11,6 @@ To use this lens, stop looking at your game, or games like it. Instead, look eve
 * Explotar el sistema per treure el màxim profit i l'exhaustivitat històrica al lore.
 
 *- In what small way can I capture the essence of that experience and put it into my game?*
+
+* Les experiències tenen en comú la **creació _ad-hoc_**.
+Un sistema de **deckbuilding dinàmic** podria captura part d'aquesta essència.
