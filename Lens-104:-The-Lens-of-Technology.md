@@ -1,3 +1,5 @@
+To make sure you are using the right technologies in the right way, ask yourself these questions:
+
 - What technologies will help deliver the experience I want to create?
     - Clojure will help us program our rules focusing on the logical behavior
     - Web Technologies will help us present the user with a familiar interface
