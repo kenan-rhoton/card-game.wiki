@@ -10,3 +10,5 @@
 * [The Lens of Technology (104)](https://github.com/kenan-rhoton/card-game/wiki/Lens-104:-The-Lens-of-Technology)
 
 * [The Lens of Your Secret Purpose (∞)](https://github.com/kenan-rhoton/card-game/wiki/Lens-%E2%88%9E:-The-Lens-of-Your-Secret-Purpose)
+
+*[The Lens of The Problem Statement(014)](https://github.com/kenan-rhoton/card-game/wiki/Lens-014:-The-Lens-of-The-Problem-Statement)
