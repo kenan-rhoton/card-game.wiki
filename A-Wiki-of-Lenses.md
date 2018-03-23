@@ -13,6 +13,6 @@
 
 * [The Lens of The Problem Statement(014)](https://github.com/kenan-rhoton/card-game/wiki/Lens-014:-The-Lens-of-The-Problem-Statement)
 
-* [The Lens of Secrets (029)](https://github.com/kenan-rhoton/card-game/wiki/The-Lens-of-Secrets-(029))
+* [The Lens of Secrets (029)](https://github.com/kenan-rhoton/card-game/wiki/Lens-029:-The-Lens-of-Secrets)
 
 * [The Lens of Competition vs. Cooperation (45)](https://github.com/kenan-rhoton/card-game/wiki/Lens-045:-The-Lens-of-Competition-vs.-Cooperation)
