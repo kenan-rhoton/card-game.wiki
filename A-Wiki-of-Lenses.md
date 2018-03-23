@@ -12,3 +12,5 @@
 * [The Lens of Your Secret Purpose (∞)](https://github.com/kenan-rhoton/card-game/wiki/Lens-%E2%88%9E:-The-Lens-of-Your-Secret-Purpose)
 
 * [The Lens of The Problem Statement(014)](https://github.com/kenan-rhoton/card-game/wiki/Lens-014:-The-Lens-of-The-Problem-Statement)
+
+* [The Lens of Secrets (029)](https://github.com/kenan-rhoton/card-game/wiki/The-Lens-of-Secrets-(029))
